@@ -29,7 +29,7 @@
 | --- | --- | --- |
 | [**EdgeForge**]([LINK]) | Sports analytics platform for MLB, NBA, NHL & WNBA | Public beta |
 | [**Sofron**]([LINK]) | Multi-tenant SaaS for cash-care clinics | Pre-launch |
-| [**Victual**]([LINK]) | Recipe & meal planning app | In development |
+| [**Victual**]([LINK]) | Recipe & meal planning app | Closed testing |
 
 ## ⚜ Tools of the trade
 
