@@ -34,7 +34,7 @@
 ## ⚜ Tools of the trade
 
 **Languages**<br>
-<img src="https://skillicons.dev/icons?i=js,ts,py,java,html,css&theme=dark" alt="JavaScript, TypeScript, Python, Java, HTML, CSS">
+<img src="https://skillicons.dev/icons?i=js,ts,py,ruby,java,html,css&theme=dark" alt="JavaScript, TypeScript, Python, Ruby, Java, HTML, CSS">
 
 **Frontend**<br>
 <img src="https://skillicons.dev/icons?i=react,vite,bootstrap&theme=dark" alt="React, Vite, Bootstrap"><br>
